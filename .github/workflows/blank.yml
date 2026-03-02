@@ -1,0 +1,18 @@
+name: Prueba
+
+run-name: Probando el flujo de trabajo...
+
+on: 
+  push:
+    branches:
+      - main  # Es buena práctica especificar la rama
+
+jobs:
+  Pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hola
+        run: echo "Hola, el flujo se está ejecutando correctamente."
+
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4  # Usamos la v4, que es la estándar actual
